@@ -1,0 +1,84 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: #1f4d3d;
+  color: #20302a;
+  padding: 30px 16px;
+}
+
+/* Feuille de cahier */
+main {
+  max-width: 500px;
+  margin: auto;
+  background: #fffef7;
+  padding: 30px 24px 24px 48px;
+  border-radius: 6px 20px 20px 6px;
+  background-image: linear-gradient(90deg, transparent 30px, #f0a0a0 30px, #f0a0a0 32px, transparent 32px);
+}
+
+h1 { margin-bottom: 8px; }
+
+form {
+  display: flex;
+  gap: 10px;
+  margin: 24px 0 16px;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  padding: 10px 0;
+  background: none;
+  border: none;
+  border-bottom: 2px solid #1f4d3d;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+form button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #f4b400;
+  font-size: 26px;
+}
+
+nav { display: flex; gap: 18px; }
+
+nav button {
+  padding: 4px 0;
+  border-bottom: 3px solid transparent;
+}
+
+nav button.actif {
+  border-color: #f4b400;
+  font-weight: bold;
+}
+
+ul { list-style: none; margin-top: 12px; }
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #c9dbe8;
+}
+
+li span { flex: 1; overflow-wrap: anywhere; }
+li.fait span { text-decoration: line-through; opacity: 0.5; }
+
+li input { width: 20px; height: 20px; accent-color: #1f4d3d; }
+
+li button { font-size: 22px; color: #b33; }
+
+#vide { padding: 24px 0; text-align: center; opacity: 0.6; }
+#compteur { margin-top: 16px; font-weight: bold; }

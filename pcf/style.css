@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: #2d3a8c;
+  color: #fff;
+  text-align: center;
+  padding: 30px 16px;
+}
+
+main {
+  max-width: 480px;
+  margin: auto;
+}
+
+h1 { margin-bottom: 8px; }
+
+.tableau {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 24px 0 16px;
+  background: #fff;
+  color: #1c2255;
+  border-radius: 20px;
+  padding: 20px 0;
+}
+
+.tableau > div + div { border-left: 3px dashed #c5c9e8; }
+
+.tableau strong {
+  display: block;
+  font-size: 56px;
+}
+
+.main { font-size: 64px; }
+
+#message {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffd84d;
+  margin-bottom: 20px;
+}
+
+.choix {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: #ffd84d;
+  color: #1c2255;
+}
+
+button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+button:disabled { opacity: 0.4; cursor: default; }
+
+.choix button {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  font-size: 34px;
+}
+
+.choix button:hover:enabled { transform: scale(1.08); }
+
+.choix span {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#rejouer {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+#rejouer[hidden] { display: none; }
+
+h2 {
+  font-size: 18px;
+  margin: 30px 0 10px;
+}
+
+ul { list-style: none; }
+
+li {
+  padding: 8px;
+  border-bottom: 1px solid #5863b0;
+}

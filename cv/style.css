@@ -1,0 +1,82 @@
+:root {
+  --fond: #463758;
+  --texte: #ffe9ea;
+  --rose: #d8a89e;
+  --sombre: #3a2c4b;
+  --erreur: #ff8a80;
+}
+
+:root[data-theme="clair"] {
+  --fond: #fdf1f1;
+  --texte: #3a2c4b;
+  --rose: #8a4f66;
+  --sombre: #ffffff;
+  --erreur: #a61b1b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--fond);
+}
+a { color: iherit; }
+h1, h2 { text-transform: uppercase; }
+.menu {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--fond);
+}
+
+.menu__liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu__liste a { font-weight: bold; text-decoration: none; text-transform: uppercase; }
+.theme { color: var(--texte); background: none; border: 1px solid var(--texte); cursor: pointer; }
+.profil, .deux-colonnes, .trois-colonnes {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.profil, .deux-colonnes { grid-template-columns: 1fr 1fr; }
+.trois-colonnes { grid-template-columns: 1fr 1fr 1fr; }
+
+.profil__photo { width: 14rem; height: 14rem; object-fit: cover; border-radius: 50%; }
+.profil__nom { font-size: 3rem; }
+.coordonnees { padding: 0; list-style: none; }
+main { max-width: 70rem; margin: 0 auto; padding: 0 1rem; }
+.champ { margin-bottom: 1rem; max-width: 30rem; }
+.champ label { display: block; }
+.champ input, .champ textarea { width: 100%; padding: 0.5rem; font: inherit; }
+.champ__erreur { margin: 0; font-weight: bold; color: var(--erreur); }
+.bouton, .haut {
+  padding: 0.6rem 1.2rem;
+  font-weight: bold;
+  color: var(--sombre);
+  background: var(--rose);
+  border: 0;
+  cursor: pointer;
+}
+.haut { position: fixed; right: 1rem; bottom: 1rem; }
+
+.pied { padding: 1rem 1rem 4rem; text-align: center; }
+
+/* Mobile */
+@media (max-width: 45rem) {
+  .profil, .deux-colonnes, .trois-colonnes { grid-template-columns: 1fr; }
+  .profil__nom { font-size: 2rem; }
+}

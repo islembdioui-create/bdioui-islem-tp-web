@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Convertisseur</h1>
+    <p>Longueur, masse, température et devises.</p>
+
+    <nav id="categories">
+      <button data-cat="longueur">Longueur</button>
+      <button data-cat="masse">Masse</button>
+      <button data-cat="temperature">Température</button>
+      <button data-cat="devises">Devises</button>
+    </nav>
+
+    <div class="bloc">
+      <label for="valeur">De</label>
+      <input type="number" id="valeur" step="any" placeholder="Ex. : 12,5">
+      <select id="de" aria-label="Unité de départ"></select>
+    </div>
+
+    <button id="inverser" aria-label="Inverser les unités">⇅</button>
+
+    <div class="bloc resultat">
+      <label for="vers">Vers</label>
+      <output id="resultat">0</output>
+      <select id="vers"></select>
+    </div>
+
+    <p id="note"></p>
+    <footer>TP Programmation Web, ESEN</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

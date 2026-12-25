@@ -1,0 +1,272 @@
+
+/* 1. Style général : on enlève les marges par défaut */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: Arial, sans-serif;
+  background-color: #222;
+  color: white;
+  line-height: 1.6;
+}
+ 
+/* 2. Menu de navigation (barre horizontale) */
+.header {
+  display: flex;                    /* éléments sur une ligne */
+  justify-content: space-between;   /* logo à gauche, menu à droite */
+  align-items: center;
+  padding: 20px;
+  background-color: #333;
+}
+ 
+.logo {
+  color: orange;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+}
+ 
+.nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+ 
+.nav a:hover {
+  color: orange;                    /* change de couleur au survol */
+}
+ 
+/* Le bouton "Réserver" du menu a un cadre orange */
+.nav .nav-reserver {
+  border: 2px solid orange;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+ 
+/* Le bouton hamburger est caché sur grand écran */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+ 
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 5px 0;
+}
+ 
+/* 3. Accueil */
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px 20px;
+}
+ 
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+ 
+.hero p {
+  margin-bottom: 20px;
+  max-width: 450px;
+}
+ 
+.hero-image {
+  font-size: 120px;
+}
+ 
+.bouton {
+  display: inline-block;
+  background-color: orange;
+  color: black;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+}
+ 
+.bouton:hover {
+  background-color: white;
+}
+ 
+/* 4. Sections */
+.section {
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: 0 auto;                   /* centre la section */
+}
+ 
+.section h2 {
+  margin-bottom: 10px;
+}
+ 
+.intro {
+  margin-bottom: 20px;
+}
+ 
+/* 5. Carte des plats : 3 colonnes avec Grid */
+.grille-plats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+ 
+.plat {
+  background-color: #333;
+  border-radius: 10px;
+  overflow: hidden;                 /* l'image ne dépasse pas des coins arrondis */
+  transition: transform 0.3s;       /* animation douce */
+}
+ 
+.plat:hover {
+  transform: scale(1.05);           /* la carte grossit au survol */
+}
+ 
+.plat-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;                /* l'image remplit la case sans se déformer */
+  display: block;
+}
+ 
+.plat-texte {
+  padding: 15px;
+}
+ 
+.plat-texte p {
+  margin: 5px 0 10px 0;
+  font-size: 14px;
+}
+ 
+.prix {
+  color: orange;
+  font-weight: bold;
+}
+ 
+/* 6. À propos */
+.apropos {
+  background-color: green;
+  padding: 50px 20px;
+}
+ 
+.apropos-contenu {
+  max-width: 600px;
+  margin: 0 auto;
+}
+ 
+.apropos h2 {
+  margin-bottom: 10px;
+}
+ 
+.apropos p {
+  margin-bottom: 10px;
+}
+ 
+/* 7. Formulaire */
+form {
+  max-width: 400px;
+}
+ 
+label {
+  display: block;
+  margin-top: 15px;
+}
+ 
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 16px;
+}
+ 
+.erreur {
+  color: red;
+  font-size: 14px;
+}
+ 
+form .bouton {
+  margin-top: 20px;
+}
+ 
+.message-ok {
+  margin-top: 15px;
+  color: lightgreen;
+}
+ 
+/* 8. Pied de page */
+.footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  background-color: black;
+}
+ 
+.footer h3 {
+  color: orange;
+  margin-bottom: 5px;
+}
+ 
+/* 9. Tablette : 2 colonnes */
+@media (max-width: 900px) {
+  .grille-plats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+ 
+/* 10. Mobile : quand l'écran fait moins de 700px */
+@media (max-width: 700px) {
+ 
+  .hamburger {
+    display: block;                 /* on montre le hamburger */
+  }
+ 
+  .nav {
+    display: none;                  /* on cache le menu */
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+  }
+ 
+  .nav.ouvert {
+    display: block;                 /* JavaScript ajoute "ouvert" au clic */
+  }
+ 
+  .nav a {
+    display: block;
+    margin: 0;
+    padding: 15px 20px;
+  }
+ 
+  .nav .nav-reserver {
+    border: none;
+    border-radius: 0;
+  }
+ 
+  .hero {
+    flex-direction: column;         /* texte au-dessus de l'image */
+    text-align: center;
+  }
+ 
+  .grille-plats {
+    grid-template-columns: 1fr;     /* 1 seule colonne */
+  }
+ 
+  .footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+ 

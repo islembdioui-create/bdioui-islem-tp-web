@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gourmando – Restaurant, Lac 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU DE NAVIGATION ===== -->
+  <header class="header">
+    <a href="#accueil" class="logo">Gourmando</a>
+
+    <button id="btn-menu" class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="menu" class="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">La carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation" class="nav-reserver">Réserver</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== ACCUEIL ===== -->
+    <section id="accueil" class="hero">
+      <div class="hero-texte">
+        <h1>Des plats faits maison, du matin au soir.</h1>
+        <p>Pâtes, grillades, tacos, burgers et entrées croustillantes, préparés chaque jour.</p>
+        <a href="#reservation" class="bouton">Réserver une table</a>
+      </div>
+      <div class="hero-image">🍽️</div>
+    </section>
+
+    <!-- ===== CARTE DES PLATS ===== -->
+    <section id="carte" class="section">
+      <h2>La carte</h2>
+      <p class="intro">Choisissez parmi nos plats préférés.</p>
+
+      <div class="grille-plats">
+        <article class="plat">
+          <div class="plat-image"><img src="samosas.jpg" alt="Samosas croustillants"></div>
+          <div class="plat-texte">
+            <h3>Samosas croustillants</h3>
+            <p>Triangles dorés farcis, servis chauds.</p>
+            <span class="prix">8 DT</span>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="plat-image"><img src="crevettes.jpg" alt="Crevettes panées"></div>
+          <div class="plat-texte">
+            <h3>Crevettes panées</h3>
+            <p>Crevettes croustillantes et sauce douce.</p>
+            <span class="prix">24 DT</span>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="plat-image"><img src="lasagnes.jpg" alt="Lasagnes maison"></div>
+          <div class="plat-texte">
+            <h3>Lasagnes maison</h3>
+            <p>Viande hachée, sauce tomate, fromage gratiné.</p>
+            <span class="prix">18 DT</span>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="plat-image"><img src="fettuccine.jpg" alt="Fettuccine au poulet"></div>
+          <div class="plat-texte">
+            <h3>Fettuccine au poulet</h3>
+            <p>Pâtes, poulet grillé, champignons, sauce crémeuse.</p>
+            <span class="prix">22 DT</span>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="plat-image"><img src="tacos.jpg" alt="Tacos gratinés"></div>
+          <div class="plat-texte">
+            <h3>Tacos gratinés</h3>
+            <p>Viande hachée, salade, tomates, sauce blanche.</p>
+            <span class="prix">16 DT</span>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="plat-image"><img src="brochettes.jpg" alt="Brochettes mixtes"></div>
+          <div class="plat-texte">
+            <h3>Brochettes mixtes</h3>
+            <p>Viande grillée, poivrons et oignons.</p>
+            <span class="prix">26 DT</span>
+          </div>
+        </article>
+
+        <article class="plat">
+          <div class="plat-image"><img src="burger.jpg" alt="Double cheeseburger"></div>
+          <div class="plat-texte">
+            <h3>Double cheeseburger</h3>
+            <p>Deux steaks, cheddar fondu, salade, tomate.</p>
+            <span class="prix">20 DT</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="apropos" class="apropos">
+      <div class="apropos-contenu">
+        <h2>À propos</h2>
+        <p>
+          Gourmando est né en 2021 avec une idée simple : proposer des plats que tout le monde aime, dans une ambiance détendue au Lac 2.
+        </p>
+        <p>
+          Tout est préparé sur place avec des produits frais.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== RÉSERVATION / CONTACT ===== -->
+    <section id="reservation" class="section">
+      <h2>Réserver une table</h2>
+      <p class="intro">Remplissez le formulaire, nous confirmons par téléphone.</p>
+
+      <form id="form-reservation" novalidate>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" placeholder="Ex : Islem Bdioui">
+        <p class="erreur" id="erreur-nom"></p>
+
+        <label for="date">Date</label>
+        <input type="date" id="date">
+        <p class="erreur" id="erreur-date"></p>
+
+        <label for="personnes">Nombre de personnes</label>
+        <input type="number" id="personnes" min="1" max="12" placeholder="Ex : 4">
+        <p class="erreur" id="erreur-personnes"></p>
+
+        <button type="submit" class="bouton">Réserver</button>
+        <p class="message-ok" id="message-ok"></p>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="footer">
+    <div>
+      <h3>Horaires</h3>
+      <p>Lundi – Jeudi : 12h – 23h</p>
+      <p>Vendredi – Dimanche : 12h – 00h</p>
+    </div>
+    <div>
+      <h3>Coordonnées</h3>
+      <p>Rue du Lac Windermere, Les Berges du Lac 2, Tunis</p>
+      <p>Tél : +216 71 000 000</p>
+      <p>bonjour@gourmando.tn</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
